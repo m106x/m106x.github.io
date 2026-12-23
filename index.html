@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InsightVR</title>
+<meta name="description" content="InsightVR is a VR game made by one developer, M106X. Apply to play on the Discord.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="InsightVR">
+<meta property="og:url" content="https://m106x.github.io/">
+<meta property="og:title" content="InsightVR">
+<meta property="og:description" content="A VR game made by one developer. Apply to play on the Discord.">
+<meta property="og:image" content="https://m106x.github.io/assets/monkey.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="The InsightVR monkey logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#d42d22">
+<link rel="icon" href="assets/monkey.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Rubik:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+<div class="sky" aria-hidden="true">
+<div class="glow g1" data-speed="-0.5"></div>
+<div class="glow g2" data-speed="-0.3"></div>
+</div>
+<canvas id="embers" aria-hidden="true"></canvas>
+<canvas id="cloud" aria-hidden="true"></canvas>
+<header class="nav">
+<a class="brand" href="#top"><img src="assets/monkey.png" alt="" width="36" height="36">InsightVR</a>
+<nav>
+<a href="#about">About</a>
+<a href="https://www.tiktok.com/@insightvrofficial" target="_blank" rel="noopener">TikTok</a>
+<a class="pill" href="https://discord.gg/wGPaxvEZFA" target="_blank" rel="noopener">Apply to play</a>
+</nav>
+</header>
+<main>
+<section class="hero" id="top">
+<img class="logo" id="logo" src="assets/monkey.png" alt="The InsightVR monkey in a riot helmet" width="512" height="512">
+<div class="hero-text">
+<p class="playing" id="playing" aria-live="polite" hidden><i class="dot" id="playing-dot"></i><span id="playing-text"></span></p>
+<h1>InsightVR</h1>
+<p>A VR game I'm making on my own. It isn't out yet, but you can apply to play.</p>
+<div class="cta">
+<a class="btn" href="https://discord.gg/wGPaxvEZFA" target="_blank" rel="noopener">Apply to play here!
+<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</a>
+<a class="ghost" href="#about">Who's making it?</a>
+</div>
+</div>
+<a class="hint" href="#about" aria-label="Scroll to the about section">
+<svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</a>
+</section>
+<section class="band about" id="about">
+<div class="wrap">
+<div class="top">
+<div class="frame-holder">
+<div class="frame" data-speed="0.12">
+<img id="tilt" class="avatar" src="assets/m106x.jpg" alt="M106X's profile picture" width="720" height="720">
+</div>
+</div>
+<div>
+<span class="tag">Solo developer</span>
+<h2>M106X</h2>
+<p>InsightVR is a one-person project, so if something's broken, that's on me. I also own the Afterburners esports team.</p>
+</div>
+</div>
+<div class="stats">
+<div class="stat"><b id="fg-members">1.1K</b><span>members in the Frutiger Games server<span class="live" id="fg-live" hidden><i class="dot on"></i><span id="fg-online"></span> online now</span></span></div>
+<div class="stat"><b>2.36M</b><span>subscribers on BubblesVR, where I animated and was an admin</span></div>
+<div class="stat"><b>27K</b><span>members in the twenty one pilots fan server I was head staff for (it's deleted now)</span></div>
+</div>
+<div class="cols">
+<div>
+<h3>Working on now</h3>
+<ul class="list">
+<li>Frutiger Games<span>Developer and server manager</span></li>
+<li>Project: Insight<span>Developer on a scrim tracking app</span></li>
+<li>Valotac<span>Beta tester</span></li>
+</ul>
+</div>
+<div>
+<h3>Before this</h3>
+<ul class="list">
+<li>Black Plasma Studio's<span>Animator</span></li>
+<li>Pro Gorilla Tag<span>Staff, 7K members</span></li>
+</ul>
+</div>
+<div>
+<h3>Good at</h3>
+<ul class="chips">
+<li>Development</li>
+<li>Blender</li>
+<li>Video editing</li>
+<li>Moderating</li>
+<li>Running a team</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section class="band join" id="join">
+<img class="ghostmonkey" src="assets/monkey.png" alt="" data-speed="-0.25">
+<div class="wrap">
+<div class="pitch">
+<h2>Want to play it?</h2>
+<p>Applications go through the Discord. Join the server and apply there.</p>
+<a class="btn" href="https://discord.gg/wGPaxvEZFA" target="_blank" rel="noopener">Apply to play here!
+<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</a>
+</div>
+<a class="invite" href="https://discord.gg/wGPaxvEZFA" target="_blank" rel="noopener">
+<span class="inv-top">Discord server</span>
+<span class="inv-head">
+<img id="inv-icon" src="assets/monkey.png" alt="" width="64" height="64">
+<span>
+<b id="inv-name">InsightVR Playtest</b>
+<span class="inv-counts" id="inv-counts" hidden>
+<span><i class="dot on"></i><span id="inv-online"></span> online</span>
+<span><i class="dot"></i><span id="inv-members"></span> <span id="inv-members-l">members</span></span>
+</span>
+</span>
+</span>
+<span class="inv-desc" id="inv-desc" hidden></span>
+<span class="inv-note" id="inv-note" hidden>New members get approved by hand.</span>
+<span class="inv-btn">Join server</span>
+</a>
+</div>
+</section>
+</main>
+<footer class="foot">
+<span>InsightVR by M106X</span>
+<nav>
+<a href="https://discord.gg/wGPaxvEZFA" target="_blank" rel="noopener">Discord</a>
+<a href="https://www.tiktok.com/@insightvrofficial" target="_blank" rel="noopener">TikTok @insightvrofficial</a>
+<a href="https://m106x.carrd.co/" target="_blank" rel="noopener">m106x.carrd.co</a>
+</nav>
+</footer>
+<script src="main.js?v=5"></script>
+</body>
+</html>
